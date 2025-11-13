@@ -20,7 +20,6 @@ export abstract class ProdutoInfantil {
         this._estoque = estoque;
     }
 
-    // GETTERS E SETTERS
 
     public get codigo() {
         return this._codigo;

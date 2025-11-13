@@ -1,6 +1,6 @@
 import { RoupaInfantil } from "../model/RoupaInfantil";
 
-export interface RoupaRepository {
+export interface IRoupaRepository {
 
    
     procurarPorCodigo(codigo: number): void;
