@@ -18,7 +18,7 @@ ${colors.fg.magenta}❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤
             1 - Cadastrar Roupa Infantil
             2 - Listar Peças
             3 - Buscar Peça por Código
-            4 - Atualizar Peça
+            4 - Atualizar Informações da Peça
             5 - Deletar Peça
             6 - Sair
 ❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤
@@ -54,7 +54,7 @@ ${colors.reset}
 
             case 4:
                 console.log(colors.fg.magenta,
-                    "\nVocê escolheu: Atualizar Peça\n", colors.reset);
+                    "\nVocê escolheu: Atualizar Informações da Peça\n", colors.reset);
                 break;
 
             case 5:
